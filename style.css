@@ -1,0 +1,48 @@
+/* #container {
+  height: 300px;
+  width: 600px;
+  background-color: rgb(170, 154, 131);
+  display: grid;
+  grid-template-columns: 80px 80px;
+  grid-template-rows: 80px 80px;
+}
+.box {
+  height: 80px;
+  width: 80px;
+  margin: 5px;
+  text-align: center;
+  color: white;
+}
+#box1 {
+  background-color: red;
+}
+#box2 {
+  background-color: green;
+}
+
+#box3 {
+  background-color: blue;
+  /* align-self: flex-end; */
+/* flex-grow: 4; */
+
+/* grid-row: 1/2; */
+/* } */
+
+/* #box4 {
+  background-color: pink;
+  color: black;
+} */
+/* 
+#box1 {
+  background-color: red;
+  height: 100px;
+  width: 100px;
+  text-align: center;
+}
+
+@media screen and( min-width:250px) {
+  .box {
+    border: 5px solid black;
+    background-color: blueviolet;
+  }
+} */
